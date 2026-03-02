@@ -1,0 +1,37 @@
+{
+      "kind": "collectionType",
+      "collectionName": "team_members",
+      "info": {
+            "singularName": "team-member",
+            "pluralName": "team-members",
+            "displayName": "Team Member",
+            "description": "CrispTV team members"
+      },
+      "options": {
+            "draftAndPublish": true
+      },
+      "pluginOptions": {},
+      "attributes": {
+            "full_name": {
+                  "type": "string",
+                  "required": true
+            },
+            "role": {
+                  "type": "string"
+            },
+            "photo": {
+                  "type": "media",
+                  "multiple": false,
+                  "required": false,
+                  "allowedTypes": [
+                        "images"
+                  ]
+            },
+            "bio": {
+                  "type": "richtext"
+            },
+            "social_links": {
+                  "type": "json"
+            }
+      }
+}

@@ -1,0 +1,48 @@
+{
+      "kind": "singleType",
+      "collectionName": "site_settings",
+      "info": {
+            "singularName": "site-setting",
+            "pluralName": "site-settings",
+            "displayName": "Site Setting",
+            "description": "Global site settings for CrispTV (homepage, branding, contact info)"
+      },
+      "options": {
+            "draftAndPublish": false
+      },
+      "pluginOptions": {},
+      "attributes": {
+            "site_name": {
+                  "type": "string",
+                  "required": true,
+                  "default": "CrispTV"
+            },
+            "hero_headline": {
+                  "type": "string"
+            },
+            "hero_subtext": {
+                  "type": "text"
+            },
+            "hero_background": {
+                  "type": "media",
+                  "multiple": false,
+                  "required": false,
+                  "allowedTypes": [
+                        "images",
+                        "videos"
+                  ]
+            },
+            "phone": {
+                  "type": "string"
+            },
+            "email": {
+                  "type": "email"
+            },
+            "whatsapp_link": {
+                  "type": "string"
+            },
+            "footer_text": {
+                  "type": "text"
+            }
+      }
+}
