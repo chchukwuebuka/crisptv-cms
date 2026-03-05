@@ -32,6 +32,14 @@
                         "images"
                   ]
             },
+            "image": {
+                  "type": "media",
+                  "multiple": false,
+                  "required": false,
+                  "allowedTypes": [
+                        "images"
+                  ]
+            },
             "starting_price": {
                   "type": "decimal"
             },

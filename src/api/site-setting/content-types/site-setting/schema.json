@@ -4,8 +4,8 @@
       "info": {
             "singularName": "site-setting",
             "pluralName": "site-settings",
-            "displayName": "Site Setting",
-            "description": "Global site settings for CrispTV (homepage, branding, contact info)"
+            "displayName": "Homepage & Site Settings",
+            "description": "Global site settings for CrispTV (homepage hero, showreel, about page, contact info)"
       },
       "options": {
             "draftAndPublish": false
@@ -29,6 +29,62 @@
                   "required": false,
                   "allowedTypes": [
                         "images",
+                        "videos"
+                  ]
+            },
+            "hero_slides": {
+                  "type": "media",
+                  "multiple": true,
+                  "required": false,
+                  "allowedTypes": [
+                        "images"
+                  ]
+            },
+            "story_headline": {
+                  "type": "string"
+            },
+            "story_subheadline": {
+                  "type": "text"
+            },
+            "years_experience": {
+                  "type": "string"
+            },
+            "events_delivered": {
+                  "type": "string"
+            },
+            "satisfied_clients": {
+                  "type": "string"
+            },
+            "showreel_video": {
+                  "type": "media",
+                  "multiple": false,
+                  "required": false,
+                  "allowedTypes": [
+                        "videos"
+                  ]
+            },
+            "about_hero_image": {
+                  "type": "media",
+                  "multiple": false,
+                  "required": false,
+                  "allowedTypes": [
+                        "images"
+                  ]
+            },
+            "about_testimonial_quote": {
+                  "type": "text"
+            },
+            "about_testimonial_name": {
+                  "type": "string"
+            },
+            "about_testimonial_role": {
+                  "type": "string"
+            },
+            "join_journey_video": {
+                  "type": "media",
+                  "multiple": false,
+                  "required": false,
+                  "allowedTypes": [
                         "videos"
                   ]
             },
